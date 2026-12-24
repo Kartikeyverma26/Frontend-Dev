@@ -1,5 +1,3 @@
-> **Archive note** This archive was assembled on December 24, 2026. Both Git dates follow a reconstructed December 2025 schedule. The learning journal below records the original timeline.
-
 # 🌟 My Frontend Development Journey  
 **Mentors / Trainers :** Sahil Kumar & Deepak Prasad  
 
